@@ -1,0 +1,18 @@
+
+.hero{
+  min-height:72vh;
+  display:grid;place-items:center;
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url('../images/gallery/photo1.jpeg') center/cover no-repeat;
+}
+.hero-inner{padding:46px 0;text-align:center}
+.hero-sub{color:#e0e0e0;margin:10px 0 22px}
+.kpis{margin-top:26px}
+.kpi{display:flex;gap:12px;align-items:flex-start}
+.kpi b{display:block}
+.badge{
+  background:rgba(0,0,0,.55);
+  backdrop-filter:blur(4px);
+  border:1px solid rgba(255,255,255,.15);
+}
